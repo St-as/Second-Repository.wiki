@@ -20,5 +20,6 @@ Syntax ![image](link)
 
 Upload and commit the image -> Commit = you approve that this image becomes a part of your repo inside GH
 
-Image will be withing the GH repository
+Image will be within the GH repository
 
+![Blackbird](https://github.com/St-as/Second-Repository/blob/main/Blackbird.jpeg)
