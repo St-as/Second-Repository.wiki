@@ -23,3 +23,25 @@ Upload and commit the image -> Commit = you approve that this image becomes a pa
 Image will be within the GH repository
 
 ![Blackbird](https://github.com/St-as/Second-Repository/blob/main/Blackbird.jpeg)
+
+##Mail link
+Syntax
+
+_Mailto:_
+
+[link text](_mailto:_email address)
+
+Use the URL link button
+
+This will trigger the mail client
+
+## Table of contents
+Syntax:
+
+At the beginning of the file
+
+# Table of Contents
+1. [Title](#Title)
+2. 
+
+If the title is longer, you will need to replace your white spaces with "-" this makes the link readable
