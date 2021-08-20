@@ -21,3 +21,4 @@ Syntax ![image](link)
 Upload and commit the image -> Commit = you approve that this image becomes a part of your repo inside GH
 
 Image will be withing the GH repository
+
